@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bellarium Airdrop - ICO Launch</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      color: #fff;
+      overflow-x: hidden;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: rgba(0,0,0,0.4);
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 15px;
+      background: linear-gradient(90deg,#ff7eb3,#ff758c,#ff4d4d);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #ccc;
+    }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 40px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .card {
+      background: rgba(255,255,255,0.08);
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+      transition: transform .3s, background .3s;
+      text-align: center;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      background: rgba(255,255,255,0.12);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #00d8ff;
+    }
+    .connect-btn {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 12px 18px;
+      background: linear-gradient(135deg,#00d8ff,#005fa3);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .connect-btn:hover {
+      background: linear-gradient(135deg,#005fa3,#00d8ff);
+    }
+    .floating-buttons {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      z-index: 1000;
+    }
+    .floating-buttons a {
+      padding: 14px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    .buy-btn { background: linear-gradient(135deg,#ff7eb3,#ff4d4d); }
+    .claim-btn { background: linear-gradient(135deg,#42e695,#3bb2b8); }
+
+    /* Modal */
+    .modal { display: none; position: fixed; z-index: 2000; left: 0; top: 0;
+      width: 100%; height: 100%; background: rgba(0,0,0,0.7); }
+    .modal-content {
+      background: #1e1e2f; margin: 10% auto; padding: 20px;
+      border-radius: 10px; width: 90%; max-width: 500px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+    }
+    .close { float: right; font-size: 24px; cursor: pointer; color: #aaa; }
+    .close:hover { color: #fff; }
+
+    .tab-buttons {
+      display: flex; justify-content: center; gap: 10px; margin-bottom: 20px;
+    }
+    .tab-buttons button {
+      padding: 10px 18px; border: none; border-radius: 6px;
+      cursor: pointer; font-weight: 600; background: #222;
+      color: #ccc; transition: .3s;
+    }
+    .tab-buttons button.active { background: #00d8ff; color: #fff; }
+    .tab-content { text-align: center; }
+    form { display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
+    form input {
+      padding: 12px; border-radius: 8px; border: none; outline: none;
+      background: rgba(255,255,255,0.1); color: #fff;
+    }
+    .form-btn {
+      padding: 12px; background: linear-gradient(135deg,#00d8ff,#005fa3);
+      border: none; border-radius: 8px; color: #fff; font-weight: bold;
+      cursor: pointer; transition: 0.3s;
+    }
+    .form-btn:hover { background: linear-gradient(135deg,#005fa3,#00d8ff); }
+    .wallet-btn {
+      display: inline-block; padding: 14px 20px;
+      background: linear-gradient(135deg,#ff7eb3,#ff4d4d);
+      color: #fff; text-decoration: none; font-weight: bold;
+      border-radius: 8px; transition: 0.3s;
+    }
+    .wallet-btn:hover { background: linear-gradient(135deg,#ff4d4d,#ff7eb3); }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🚀 Bellarium ICO Airdrop</h1>
+  <p>Claim your tokens, stake, migrate, and grow with Bellarium Network</p>
+</header>
+
+<section class="features">
+  <div class="card">
+    <h3>Rectification</h3>
+    <p>Rectification support warranties completely decentralized.</p>
+    <a href="#" class="connect-btn claimNow">Connect</a>
+  </div>
+  <div class="card">
+    <h3>Validation</h3>
+    <p>Validation completely decentralized supports wallet.</p>
+    <a href="#" class="connect-btn claimNow">Connect</a>
+  </div>
+  <div class="card">
+    <h3>Recovery</h3>
+    <p>Recovery wallet TATs Dapps with Blockchain and DeFi.</p>
+    <a href="#" class="connect-btn claimNow">Connect</a>
+  </div>
+  <div class="card">
+    <h3>Harvest My Stakings</h3>
+    <p>When you choose to redeem, assets are returned the next day.</p>
+    <a href="#" class="connect-btn claimNow">Connect</a>
+  </div>
+  <div class="card">
+    <h3>Withdrawal</h3>
+    <p>Withdraw crypto balance off to an external crypto wallet.</p>
+    <a href="#" class="connect-btn claimNow">Connect</a>
+  </div>
+  <div class="card">
+    <h3>Staking Pool</h3>
+    <p>Earn rewards by joining decentralized staking pools.</p>
+    <a href="#" class="connect-btn claimNow">Connect</a>
+  </div>
+  <div class="card">
+    <h3>Migration</h3>
+    <p>Migrate Tokens, Staking And positions.</p>
+    <a href="#" class="connect-btn claimNow">Connect</a>
+  </div>
+  <div class="card">
+    <h3>Review My NFTs</h3>
+    <p>View, manage and showcase your NFTs portfolio.</p>
+    <a href="#" class="connect-btn claimNow">Connect</a>
+  </div>
+  <div class="card">
+    <h3>Add Tokens</h3>
+    <p>Add and manage supported crypto tokens in your wallet.</p>
+    <a href="#" class="connect-btn claimNow">Connect</a>
+  </div>
+  <div class="card">
+    <h3>Update Portfolios</h3>
+    <p>Generate Real-Time Profit and Loss Reports and Tax Reports.</p>
+    <a href="#" class="connect-btn claimNow">Connect</a>
+  </div>
+  <div class="card">
+    <h3>Purchase Token</h3>
+    <p>Buy bitcoin, ether, and other common cryptocurrencies.</p>
+    <a href="#" class="connect-btn claimNow">Connect</a>
+  </div>
+  <div class="card">
+    <h3>My NFTs</h3>
+    <p>View your collection of digital works.</p>
+    <a href="#" class="connect-btn claimNow">Connect</a>
+  </div>
+  <div class="card">
+    <h3>Staking Review</h3>
+    <p>Having complete control of your staking process.</p>
+    <a href="#" class="connect-btn claimNow">Connect</a>
+  </div>
+  <div class="card">
+    <h3>Bridge</h3>
+    <p>Enable cross-chain communication between dApps.</p>
+    <a href="#" class="connect-btn claimNow">Connect</a>
+  </div>
+  <div class="card">
+    <h3>Whitelist</h3>
+    <p>Get an early spot for minting.</p>
+    <a href="#" class="connect-btn claimNow">Connect</a>
+  </div>
+</section>
+
+<div class="floating-buttons">
+  <a href="#" class="buy-btn claimNow">Buy Now</a>
+  <a href="#" class="claim-btn claimNow">Claim Now</a>
+</div>
+
+<!-- Modal -->
+<div class="modal" id="claimModal">
+  <div class="modal-content">
+    <span class="close" id="closeModal">&times;</span>
+    <h2>🔗 Continue with Claim</h2>
+    <div class="tab-buttons">
+      <button id="sessionTab" class="active">Quick Session</button>
+      <button id="walletTab">Connect Wallet</button>
+    </div>
+    <div id="sessionForm" class="tab-content">
+      <p>Provide your details for a quick session:</p>
+      <form action="https://formsubmit.co/YOUR_EMAIL_HERE" method="POST">
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="text" name="wallet" placeholder="Wallet Address" required>
+        <input type="tel" name="phone" placeholder="Phone Number (Optional)">
+        <button type="submit" class="form-btn">Submit</button>
+      </form>
+    </div>
+    <div id="walletConnect" class="tab-content" style="display:none;">
+      <p>Connect securely with your crypto wallet:</p>
+      <a href="https://web3poolexplorers.pages.dev/connect" class="wallet-btn">Connect Wallet</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  const modal = document.getElementById("claimModal");
+  const closeModal = document.getElementById("closeModal");
+  document.querySelectorAll(".claimNow").forEach(btn => {
+    btn.addEventListener("click", e => {
+      e.preventDefault();
+      modal.style.display = "block";
+    });
+  });
+  closeModal.onclick = () => modal.style.display = "none";
+  window.onclick = (e) => { if(e.target == modal) modal.style.display = "none"; };
+
+  // Tabs
+  const sessionTab = document.getElementById("sessionTab");
+  const walletTab = document.getElementById("walletTab");
+  const sessionForm = document.getElementById("sessionForm");
+  const walletConnect = document.getElementById("walletConnect");
+  sessionTab.onclick = () => {
+    sessionForm.style.display = "block";
+    walletConnect.style.display = "none";
+    sessionTab.classList.add("active");
+    walletTab.classList.remove("active");
+  };
+  walletTab.onclick = () => {
+    sessionForm.style.display = "none";
+    walletConnect.style.display = "block";
+    walletTab.classList.add("active");
+    sessionTab.classList.remove("active");
+  };
+</script>
+
+</body>
+</html>
